@@ -1,0 +1,13 @@
+build/
+.vs/
+*.VC.db
+*.VC.opendb
+*.sln.docstates
+*.user
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.log
+Thumbs.db
+Desktop.ini

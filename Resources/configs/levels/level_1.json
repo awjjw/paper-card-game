@@ -1,0 +1,66 @@
+{
+  "Playfield": [
+    {
+      "CardId": 101,
+      "CardFace": 5,
+      "CardSuit": 3,
+      "Position": { "x": 220, "y": 1640 }
+    },
+    {
+      "CardId": 102,
+      "CardFace": 6,
+      "CardSuit": 1,
+      "Position": { "x": 300, "y": 1420 }
+    },
+    {
+      "CardId": 103,
+      "CardFace": 2,
+      "CardSuit": 1,
+      "Position": { "x": 470, "y": 1180 }
+    },
+    {
+      "CardId": 104,
+      "CardFace": 3,
+      "CardSuit": 0,
+      "Position": { "x": 640, "y": 1640 }
+    },
+    {
+      "CardId": 105,
+      "CardFace": 4,
+      "CardSuit": 2,
+      "Position": { "x": 720, "y": 1420 }
+    },
+    {
+      "CardId": 106,
+      "CardFace": 2,
+      "CardSuit": 0,
+      "Position": { "x": 900, "y": 1180 }
+    },
+    {
+      "CardId": 107,
+      "CardFace": 1,
+      "CardSuit": 3,
+      "Position": { "x": 860, "y": 1640 }
+    }
+  ],
+  "Hand": [
+    {
+      "CardId": 301,
+      "CardFace": 7,
+      "CardSuit": 0,
+      "Position": { "x": 250, "y": 220 }
+    },
+    {
+      "CardId": 302,
+      "CardFace": 0,
+      "CardSuit": 2,
+      "Position": { "x": 270, "y": 220 }
+    }
+  ],
+  "Tray": {
+    "CardId": 303,
+    "CardFace": 3,
+    "CardSuit": 0,
+    "Position": { "x": 700, "y": 220 }
+  }
+}
